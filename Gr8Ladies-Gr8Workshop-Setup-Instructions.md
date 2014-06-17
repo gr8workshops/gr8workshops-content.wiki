@@ -1,5 +1,5 @@
 ## Prerequisites
-A working laptop with power cord
+A working laptop with power cord.  Internet access.
 
 ## Overview
 We’ll need a few developments tools to get setup.  You are welcome to substitute the equivalent of your choice, but we have suggestions for each category if you don’t have a preference.
