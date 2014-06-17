@@ -40,10 +40,10 @@ For Windows 8.1, search for 'environment variables' and select 'Edit the system 
 To install Groovy and Grails we suggest, the Groovy enVironment Manager(GVM).  The website fro gvm is http://gvmtool.net/ To install, open the terminal and run curl -s get.gvmtool.net | bash  (Remember to restart after installation) and then run ‘gvm use groovy 2.2.2’ followed by ‘gvm use grails 2.3.8’ and follow the prompts.  If you don't use other version of Groovy and/or Grails, you can run 'gvm default groovy 2.2.2' and 'gvm default grails 2.3.8' to avoid having to run the use command every time you start a new terminal.  Then, restart the terminal.
 
 ### Groovy
-It is not necessary to download Groovy separately if you just did the gvm step. If you did not install gvm, Groovy, the programming language, can be downloaded via Groovy enVironment Manager (GVM) or directly at http://groovy.codehaus.org/Download .  Please use Groovy 2.2.2 or earlier.
+It is not necessary to download Groovy separately if you just did the gvm step. If you did not install gvm, Groovy, the programming language, can be downloaded via Groovy enVironment Manager (GVM) or directly at http://groovy.codehaus.org/Download .  Please use Groovy 2.2.2 or earlier. When it asks to set groovy 2.2.2 as default, type y and press enter.
 
 ### Grails
-It is not necessary to download Grails separately if you just did the gvm step. If you did not install gvm, Grails, can be downloaded from https://grails.org/download.  Please use Grails 2.3.8 (or any 2.3.x version if already installed).
+It is not necessary to download Grails separately if you just did the gvm step. If you did not install gvm, Grails, can be downloaded from https://grails.org/download.  Please use Grails 2.3.8 (or any 2.3.x version if already installed). When it asks to set grails 2.3.8 as default, type y and press enter.
 
 ### Version Control
 Git is the suggested version control for maintaining code.  If you already downloaded msysgit fo PC, you have git installed already.  Otherwise, please download the correct version for your operating system(os) at http://git-scm.com/downloads and start reading the docs at http://git-scm.com/book/en/Getting-Started-About-Version-Control if you aren’t familiar with version control already.  To host your code, we suggest http://github.com.  Please setup an account before the workshop.  Some of the sessions will require the download of code from repositories hosted on github.
