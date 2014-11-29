@@ -29,7 +29,7 @@ You will need to install the java jdk.  To check if this is already installed, t
 Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download the jdk7 for your operating system.  Go to http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and accept the license agreement.
 
 * Mac: Select jdk-7u71-macosx-x64.dmg (for "Mac OS X x64") to download. Wait until the download completes. From your downloads, click on jdk-7u71-macosx-x64.dmg (if it says jdk-7u71-macosx-x64.dmg.part, it has not yet completed downloading). Find the window that pops up and double click on the icon. An installer window will open that can be found on the toolbar. Click "Continue" and then "Install." You will be asked to enter a password. This is the password you use to login to your computer. Enter it and hit enter or click "Install Software." When it is finished, you can select "Close" on the Installer window. To test that the install worked, go to your terminal and type **java -version** and hit enter. 
-    - Set the environment variable for JAVA_HOME. To do this, open the shell. To set java home in the current session you can type **echo export JAVA_HOME=\`/usr/libexec/java_home -v 1.7\` >> .profile** and press enter in your terminal.  
+    - Set the environment variable for JAVA_HOME. To do this, open the shell. To set java home in the current session you can type **echo export JAVA_HOME=\`/usr/libexec/java_home -v 1.7\` >> .profile** and press enter in your terminal. NOTE: the \` is the “back-tick,” not a comma. The back-tick is on the same key as the ~, in the upper left corner of the keyboard. 
     - Type source .profile and press enter. To test, type echo $JAVA_HOME and press enter. /Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home  (or the location or your java installation) should print to the screen.
 
 * PC (before Windows 8): 
@@ -60,6 +60,15 @@ Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download
 * Then, type **gvm use grails 2.3.8**  When prompted, type **y** and press enter.  (That is two separate installs, one for groovy and one for grails).
 * To verify your installs, type **groovy -version** and press enter. The output should begin with "Groovy Version: 2.2.2."  
 * To verify your grails install, type **grails -version** and press enter. The output should be "Grails version: 2.3.8"
+
+### Verify your installs
+* From the terminal, type **grails create-app demo** and press enter. This will create a new grails application folder called demo. 
+* Wait until the terminal prints "Created Grails Application."
+* Type **cd demo** and press enter. This will change your current directory to be the grails application directory you just created.
+* Type **grails run-app** and press enter. This will run the application you created.
+* Wait until the terminal prints "Server running. Browse to http://localhost:8080/demo"
+* Navigate, in a browser, to http://localhost:8080/demo
+* You should see a green and white screen that says "Grails" at the top.
 
 ### Version Control
 **For the advanced track only**
