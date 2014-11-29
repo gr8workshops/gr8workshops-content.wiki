@@ -36,7 +36,7 @@ Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download
     - Right-click on the My Computer icon on your desktop and select Properties. 
     - Click the Advanced tab. Click the Environment Variables button. 
     - Under System Variables, click New. Enter the variable name as JAVA_HOME. 
-    - Enter the variable value as the installation path for the Java Development Kit. The default is C:\Program Files\Java\jdk1.7.0_71\bin. 
+    - Enter the variable value as the installation path for the Java Development Kit. The default is **C:\Program Files\Java\jdk1.7.0_71\bin** 
     - Click OK. Click Apply Changes.
 
 * Window 8.0+: 
@@ -46,9 +46,9 @@ Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download
     - In the window that pops up, select the 'Environment Variables' button.  
     - In the second window from the top, find the row where the variable is 'Path' and click 'edit'.  
     - At the end of the input titled 'Variable value', add a semi-colon if one doesn't exist and then add the path to where you installed Java.  
-    - For the suggested jdk7 download, the default is 'C:\Program Files\Java\jdk1.7.0_71\bin'.  Also, add a new variable 'JAVA_HOME' if it doesn't exist.  Set this to the same path. 
-    - Try typing java -version from your terminal.  You should see Java 1.7.0_71 as output. If java is still not installed, verify your path is set correctly.  
-    - Next try 'echo $JAVA_HOME'.  You should see the path to your java installation.  If it's blank, verify your settings.
+    - For the suggested jdk7 download, the default is **C:\Program Files\Java\jdk1.7.0_71\bin**  Also, add a new variable **JAVA_HOME** if it doesn't exist.  Set this to the same path. 
+    - Try typing **java -version** from your terminal.  You should see Java 1.7.0_71 as output. If java is still not installed, verify your path is set correctly.  
+    - Next type **echo $JAVA_HOME** in the terminal.  You should see the path to your java installation.  If it's blank, verify your settings.
 
 * Other: Set the environment variable for JAVA_HOME to the location where you install the download.  For help specific to your operating system, search for it on google. 
 
