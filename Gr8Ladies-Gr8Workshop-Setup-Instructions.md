@@ -24,13 +24,18 @@ We’ll need a few developments tools to get setup.  You are welcome to substitu
 ### Java 
 You will need to install the java jdk.  To check if this is already installed, try typing ‘java -version’ (remove the quotes) from the terminal. You should see something like this:
 
-(find a place to host the image...)
+> java version "1.7.0_45"
+> Java(TM) SE Runtime Environment (build 1.7.0_45-b18)
+> Java HotSpot(TM) 64-Bit Server VM (build 24.45-b08, mixed mode)
+
 
 Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download the jdk7 for your operating system.  Go to http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and accept the license agreement.
 
 * Mac: Select jdk-7u71-macosx-x64.dmg (for "Mac OS X x64") to download. Wait until the download completes. From your downloads, click on jdk-7u71-macosx-x64.dmg (if it says jdk-7u71-macosx-x64.dmg.part, it has not yet completed downloading). Find the window that pops up and double click on the icon. An installer window will open that can be found on the toolbar. Click "Continue" and then "Install." You will be asked to enter a password. This is the password you use to login to your computer. Enter it and hit enter or click "Install Software." When it is finished, you can select "Close" on the Installer window. To test that the install worked, go to your terminal and type **java -version** and hit enter. 
     - Set the environment variable for JAVA_HOME. To do this, open the shell. To set java home in the current session you can type **echo export JAVA_HOME=\`/usr/libexec/java_home -v 1.7\` >> .profile** and press enter in your terminal. NOTE: the \` is the “back-tick,” not a comma. The back-tick is on the same key as the ~, in the upper left corner of the keyboard. 
     - Type source .profile and press enter. To test, type echo $JAVA_HOME and press enter. /Library/Java/JavaVirtualMachines/jdk1.7.0_71.jdk/Contents/Home  (or the location or your java installation) should print to the screen.
+    - if you see this message: **JAVA_HOME is not defined correctly, can not execute: /System/Library/Frameworks/JavaVM.framework/Home/bin/java**
+    - Try setting java home to **/Library/Java/JavaVirtualMachines/(version number)/Contents/Home** and then run **source .profile**
 
 * PC (before Windows 8): 
     - Right-click on the My Computer icon on your desktop and select Properties. 
