@@ -57,9 +57,9 @@ Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download
 
 * Other: Set the environment variable for JAVA_HOME to the location where you install the download.  For help specific to your operating system, search for it on google. 
 
-### GVM
-* To install Groovy and Grails we suggest gvm, the Groovy enVironment Manager. 
-* To install, open the terminal and type **curl -s get.gvmtool.net | bash** The symbol between .net and bash is the pipe.  This should be achieved by pressing shift along with the key above enter/return.  
+### SDKMAN
+* To install Groovy and Grails we suggest sdkman, the Software Development Kit Manager. 
+* To install, open the terminal and type **curl -s get.sdkman.io | bash** The symbol between .net and bash is the pipe.  This should be achieved by pressing shift along with the key above enter/return.  
 * Then, ignore the output and restart the terminal (this means close all the terminal windows and reopen the terminal). 
 * Type **gvm use groovy 2.2.2**  When prompted, type **y** and press enter. 
 * Then, type **gvm use grails 2.3.8**  When prompted, type **y** and press enter.  (That is two separate installs, one for groovy and one for grails).
