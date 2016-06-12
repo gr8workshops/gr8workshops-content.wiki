@@ -62,10 +62,10 @@ Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download
 * To install Groovy and Grails we suggest sdkman, the Software Development Kit Manager. 
 * To install, open the terminal and type **curl -s get.sdkman.io | bash** The symbol between .net and bash is the pipe.  This should be achieved by pressing shift along with the key above enter/return.  
 * Then, ignore the output and restart the terminal (this means close all the terminal windows and reopen the terminal). 
-* Type **sdk use groovy 2.2.2**  When prompted, type **y** and press enter. 
-* Then, type **sdk use grails 2.3.8**  When prompted, type **y** and press enter.  (That is two separate installs, one for groovy and one for grails).
-* To verify your installs, type **groovy -version** and press enter. The output should begin with "Groovy Version: 2.2.2."  
-* To verify your grails install, type **grails -version** and press enter. The output should be "Grails version: 2.3.8"
+* Type **sdk use groovy 2.4.5**  When prompted, type **y** and press enter. 
+* Then, type **sdk use grails 3.0.17**  When prompted, type **y** and press enter.  (That is two separate installs, one for groovy and one for grails).
+* To verify your installs, type **groovy -version** and press enter. The output should begin with "Groovy Version: 2.4.5."  
+* To verify your grails install, type **grails -version** and press enter. The output should be "Grails version: 3.0.17"
 
 ### Verify your installs
 * From the terminal, type **grails create-app demo** and press enter. This will create a new grails application folder called demo. 
