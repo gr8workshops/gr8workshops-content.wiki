@@ -21,15 +21,34 @@ We’ll need a few developments tools to get setup.  You are welcome to substitu
 
 * PC: we suggest downloading msysgit.  The program Git Bash will serve as the terminal and it will also have git, curl, and other useful tools.  Download from http://msysgit.github.io/  Please run as administrator to avoid issues with permissions.  When installing, choose "use from bash only." Then, choose "Checkout Windows style commit unix-style endings."
 
-### Java 
-You will need to install the java jdk.  To check if this is already installed, try typing ‘java -version’ (remove the quotes) from the terminal. You should see something like this:
+### SDKMAN
+To install Groovy and Grails we suggest sdkman, the Software Development Kit Manager. 
+
+* To install sdkman, open the terminal and type **curl -s get.sdkman.io | bash** The symbol between .io and bash is the pipe.  This should be achieved by pressing shift along with the key above enter/return.  
+* Then, ignore the output and restart the terminal (this means close all the terminal windows and reopen the terminal).
+
+Next find the latest available version for each project you want to install and then install it.
+* For example, Type **sdk list java**.  Then, type **sdk use java 8u121** or use the most recent version that starts with 8.  *This is very important because many libraries will not work with java 9!* When prompted, type **y** and press enter to install it. For java installations, you will also need to agree to the oracle license agreement.  In the same way, type **y** and press enter.  Installing java will require admin rights so when prompted, enter the password you use for this computer.
+* To verify the installation succeeded, type **java -version** and you should get a response like the one in the next section.  If this step fails, try again or use the manual instructions below.
+
+Next, install groovy and grails.
+
+* Start by typing **sdk list groovy** 
+* Type **sdk use groovy 2.4.9** or the newest version available.  When prompted, type **y** and press enter.
+* Next type **sdk list grails**
+* Then, type **sdk use grails 3.2.7** or the highest number available.  When prompted, type **y** and press enter.
+* To verify your installs, type **groovy -version** and press enter. The output should begin with "Groovy Version: 2.4.9" or the version number you installed.
+* To verify your grails install, type **grails -version** and press enter. The output should be "Grails version: 3.2.7" or the version number you installed. Please note that the groovy version may be different than the one you installed. That is ok and grails will know how to handle it.
+
+#### Java (if you are unable to install it through sdkman)
+If you were unable to get it through sdkman, you will need to install the java jdk manually.  To check if this is already installed, try typing ‘java -version’ (remove the quotes) from the terminal. You should see something like this:
 
 > java version "1.7.0_45"
 > Java(TM) SE Runtime Environment (build 1.7.0_45-b18)
 > Java HotSpot(TM) 64-Bit Server VM (build 24.45-b08, mixed mode)
 
 
-Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download the jdk7 for your operating system.  Go to http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and accept the license agreement.
+Any Java 7 or Java 8 installation will work.  If there isn't a java JDK on your machine or if it's not 7 or 8, download the most recent java version for your operating system.  Go to http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and accept the license agreement.
 
 * Mac: 
     - Select jdk-7u71-macosx-x64.dmg (for "Mac OS X x64") to download. Wait until the download completes. From your downloads, click on jdk-7u71-macosx-x64.dmg (if it says jdk-7u71-macosx-x64.dmg.part, it has not yet completed downloading). Find the window that pops up and double click on the icon. An installer window will open that can be found on the toolbar. Click "Continue" and then "Install." You will be asked to enter a password. This is the password you use to login to your computer. Enter it and hit enter or click "Install Software." When it is finished, you can select "Close" on the Installer window. To test that the install worked, go to your terminal and type **java -version** and hit enter. 
@@ -56,25 +75,16 @@ Java 1.6 or higher is fine.  If there isn't a java jdk on your machine, download
     - Try typing **java -version** from your terminal.  You should see Java 1.7.0_71 as output. If java is still not installed, verify your path is set correctly.  
     - Next type **echo $JAVA_HOME** in the terminal.  You should see the path to your java installation.  If it's blank, verify your settings.
 
-* Other: Set the environment variable for JAVA_HOME to the location where you install the download.  For help specific to your operating system, search for it on google. 
-
-### SDKMAN
-* To install Groovy and Grails we suggest sdkman, the Software Development Kit Manager. 
-* To install, open the terminal and type **curl -s get.sdkman.io | bash** The symbol between .net and bash is the pipe.  This should be achieved by pressing shift along with the key above enter/return.  
-* Then, ignore the output and restart the terminal (this means close all the terminal windows and reopen the terminal). 
-* Type **sdk use groovy 2.4.5**  When prompted, type **y** and press enter. 
-* Then, type **sdk use grails 3.0.17**  When prompted, type **y** and press enter.  (That is two separate installs, one for groovy and one for grails).
-* To verify your installs, type **groovy -version** and press enter. The output should begin with "Groovy Version: 2.4.5."  
-* To verify your grails install, type **grails -version** and press enter. The output should be "Grails version: 3.0.17"
+* Other: Set the environment variable for JAVA_HOME to the location where you install the download.  For help specific to your operating system, search for it on google.
 
 ### Verify your installs
-* From the terminal, type **grails create-app demo** and press enter. This will create a new grails application folder called demo. 
+* From the terminal, navigate to the directory where you want to work.  Type **grails create-app demo** and press enter. This will create a new grails application folder called demo. 
 * Wait until the terminal prints "Created Grails Application."
 * Type **cd demo** and press enter. This will change your current directory to be the grails application directory you just created.
 * Type **grails run-app** and press enter. This will run the application you created.
-* Wait until the terminal prints "Server running. Browse to http://localhost:8080/demo"
-* Navigate, in a browser, to http://localhost:8080/demo
-* You should see a green and white screen that says "Grails" at the top.
+* Wait until the terminal prints "Grails application running at http://localhost:8080 in environment: development"
+* Navigate, in a browser, to http://localhost:8080
+* You should see a green and white screen that says "Welcome to Grails".
 
 ### Version Control
 **For the advanced track only**
